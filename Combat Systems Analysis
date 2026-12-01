@@ -1,0 +1,123 @@
+# Combat Systems Analysis
+
+## Case Study 1: Throne & Liberty Build Optimization
+
+### Objective
+
+Investigate the trade\-off between poison\-based gameplay and sustained\-pressure gameplay.
+
+### Hypothesis
+
+Traditional builds may overinvest in poison mechanics at the expense of consistency and accessibility.
+
+### Testing Areas
+
+- Damage Consistency
+- Resource Management
+- Skill Synergy
+- Rotation Complexity
+- Build Accessibility
+
+### Key Finding
+
+Players often achieve greater consistency through sustained\-pressure gameplay loops than highly specialized poison\-focused rotations.
+
+### Design Lessons
+
+- Consistency can outperform peak theoretical damage in practical gameplay.
+- Resource efficiency frequently influences long\-term performance.
+- Build accessibility affects adoption and player satisfaction.
+- Players often optimize around reliability rather than maximum output potential.
+
+### Skills Demonstrated
+
+- Combat Design
+- Balance Analysis
+- Player Decision Making
+- Gameplay Flow
+- Systems Analysis
+
+---
+
+## Case Study 2: Aion 2 Combat Rework Analysis
+
+### Problem
+
+Aion 2's extensive use of macros reduced meaningful player interaction and lowered the effective skill ceiling of combat.
+
+### Developer Response
+
+NCSoft redesigned combat systems to reward manual gameplay and reduce the effectiveness of macros.
+
+### Community Reaction
+
+Korean community responses generally fell into several categories:
+
+#### Supporters of Higher Skill Expression
+
+Many players welcomed increased emphasis on manual execution, timing, and decision\-making.
+
+#### Players Concerned About Complexity
+
+Some players felt the changes increased mechanical demands without providing sufficient rewards.
+
+#### Class\-Specific Concerns
+
+Numerous discussions focused on class balance, rotation complexity, PvP effectiveness, and perceived nerfs.
+
+#### Players Who Felt the Changes Did Not Go Far Enough
+
+A portion of the community argued that the combat system continued to lack sufficient depth, build diversity, and meaningful engagement despite the rework.
+
+### Design Lessons
+
+The strongest themes emerging from community feedback were:
+
+- Agency
+- Build Expression
+- Class Identity
+- Reward Structures
+- Skill Expression
+
+Many Korean players seem to be arguing:
+More Risk
+↓
+More Damage
+
+Not:
+More Responsibility
+↓
+More Damage
+
+A good Templar might save a raid.
+
+An Assassin might top the damage chart.
+
+Those aren't equivalent contributions.
+
+Players often evaluate classes
+through DPS rankings.
+
+However, role effectiveness may
+include:
+
+- Survivability
+- Utility
+- Threat Management
+- Crowd Control
+- Team Enablement
+
+### Conclusion
+
+Player engagement appears strongly linked to meaningful decision\-making rather than passive optimization.
+
+The community response suggests that players place significant value on agency, mastery, and opportunities to distinguish themselves through execution and system knowledge.
+
+### Skills Demonstrated
+
+- Combat Systems Design
+- Community Feedback Analysis
+- Systems Thinking
+- Player Behavior Analysis
+- Engagement Modeling
+
